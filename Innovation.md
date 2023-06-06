@@ -1,4 +1,4 @@
-While there are several hardware accelerators available, they are either tailored for particular neural networks or have their own difficult-to-use workflows. We integrate our design into HLS4ML, hence solving a major problem in a tool widely being used in the scientific community. In addition, our architecture has the following features:
+<a name="innovation"></a> While there are several hardware accelerators available, they are either tailored for particular neural networks or have their own difficult-to-use workflows. We integrate our design into HLS4ML, hence solving a major problem in a tool widely being used in the scientific community. In addition, our architecture has the following features:
 
 ### 1. Uniform dataflow
 Conv2d, Dense, and Matmul layers are all executed through similar dataflow, with 100% PE utilization
