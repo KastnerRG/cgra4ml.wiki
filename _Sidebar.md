@@ -1,10 +1,7 @@
 ## Table of Contents
 
-- [Home](#home)
-- [Innnovation](#Innovation)
-- [Project Details](#project_details)
-  - [Current Features](#features)
-  - [Modules](#modules)
-- [Project Motivation and Goals](#motivation)
-- [Workflow for our system](#workflow)
-- [To do list](#to_do)
+* [Innovation](Innovation.md)
+* [Project Details](Project-Details.md)
+* [Project Motivation and Goals](Project-Motivation-and-Goals.md)
+* [Workflow for our system](Workflow-for-our-system.md)
+* [To do list](To-do-list.md)
