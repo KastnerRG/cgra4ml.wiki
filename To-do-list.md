@@ -1,4 +1,6 @@
 <a name="to_do"></a> 
+
+We are also planning to add new features for this project as follows. Stay tuned for more updates!
 - [x] Github Actions + iVerilog for automatic verification
 - [ ] PyTest for parametrized testing
 - [ ] Simplify parameters
