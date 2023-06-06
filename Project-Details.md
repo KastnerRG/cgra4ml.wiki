@@ -1,6 +1,6 @@
 ### <a name="features"></a> Current Features
 
-![System](docs/sys.PNG)
+![System](https://github.com/abarajithan11/dnn-engine/blob/master/docs/sys.PNG)
 
 ##### AXI Stream Design
 
@@ -17,7 +17,7 @@
 * A processing element here consists of only a multiplier, adder and pipeline registers. Partial sums are kept only inside accumulators through the entire processing, to produce an output pixel. No SRAMs are needed to store partial sums.
 * Inputs to multiplier and adder come from clock-gated registers, which prevent switching when (1) master is invalid, (2) slave is not ready & data needs to be pushed, (3) either weight or input is zero, resulting in zero. (3) stops switching in 86% of the computations of a 4-bit VGG16 network trained for 80% weight sparsity, achieving 90% accuracy in CIFAR10.
 
-![PE](docs/pe.PNG)
+![PE](https://github.com/abarajithan11/dnn-engine/blob/master/docs/pe.PNG)
 
 ##### Dataflow
 
@@ -25,8 +25,8 @@
 * The dataflow eliminates need for partial sum SRAMs, saving area. It also eliminates the need for multiple datapaths, saving resources.
 * Primarily output stationary, since data movement of outputs is minimized. Weight stationary wrt system, as weights are fetched once and reused thousands of times. Inputs are reused in both dimensions of spatial convolution.
 
-![Tiling](docs/tiling.PNG)
-![Dataflow](docs/dataflow.PNG)
+![Tiling](https://github.com/abarajithan11/dnn-engine/blob/master/docs/tiling.PNG)
+![Dataflow](https://github.com/abarajithan11/dnn-engine/blob/master/docs/dataflow.PNG)
 
 ##### Verification
 
