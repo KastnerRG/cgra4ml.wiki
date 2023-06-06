@@ -1,4 +1,4 @@
-Refer to the documents below for more updates:
+We have prepared details presentations and documents for this project to meet CSE 237 course requirement. Please refer to the corresponding links below for the reference:
 
 - Project Overview:
 - Project Specifications: [docs](https://docs.google.com/document/d/1SLFzM2F2xkEAeCaVlXb_mL__qlsh00V4NdrKU_GPpx8/edit?usp=sharing)
