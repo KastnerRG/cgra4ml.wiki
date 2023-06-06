@@ -1,4 +1,5 @@
-<a name="to_do"></a> - [x] Github Actions + iVerilog for automatic verification
+<a name="to_do"></a> 
+- [x] Github Actions + iVerilog for automatic verification
 - [ ] PyTest for parametrized testing
 - [ ] Simplify parameters
 - [ ] Refactor, simplify RTL design
