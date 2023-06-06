@@ -1,5 +1,6 @@
 ## Table of Contents
 
+* [Home](https://github.com/abarajithan11/dnn-engine/wiki)
 * [Project Motivation and Goals](https://github.com/abarajithan11/dnn-engine/wiki/Project-Motivation-and-Goals)
 * [Project Details](https://github.com/abarajithan11/dnn-engine/wiki/Project-Details)
   - [Current Features](https://github.com/abarajithan11/dnn-engine/wiki/Project-Details#-current-features)
