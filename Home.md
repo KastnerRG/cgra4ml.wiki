@@ -10,27 +10,22 @@ from deepsocflow import Hardware, Bundle, QInput, BundleModel, QConvCore, QDense
 '''
 0. Specify Hardware
 '''
-hw = Hardware(
-  input_bits= 8,
-  sum_bits= 24,
-  weights_bits= 4,
-  bias_bits= 16,
-
-  kernel_size_max= (13, 13),
-  channels_in_max= 512,
-  channels_out_max= 512,
-  image_size_max= (32,32),
-
-  sv_header_path= "rtl/include/",
-  tcl_path= "fpga/scripts/"
-)
+hw = Hardware (
+        bits_input       = 8,
+        bits_weights     = 4,
+        bits_sum         = 24,
+        bits_bias        = 16,
+        max_kernel_size  = (13, 13),
+        max_channels_in  = 512,
+        max_channels_out = 512,
+        max_image_size   = (32,32),
+     )
 hw.export() # Generates: config_hw.svh, config_hw.tcl
 
 
 '''
 1. Build Model
 '''
-
 # model = Model.from_json('config_model.json')  # Alternatively, can build model from json
 
 x = QInput(
@@ -118,9 +113,9 @@ model.export() # Generates: savedmodel, config_model.json
 '''
 3. Export for inference
 
-1. Runs forward pass in float32, records intermediate tensors
-2. Runs forward pass in integer, comparing with float32 for zero error
-3. Generates 
+- Runs forward pass in float32, records intermediate tensors
+- Runs forward pass in integer, comparing with float32 for zero error
+- Generates 
       - config_firmware.h
       - weights.bin
       - expected.bin
